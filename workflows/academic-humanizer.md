@@ -21,7 +21,7 @@ diagnosis in the requested format. For broader research review, use the standard
    when adjudicating a scientific claim is part of the task.
 
 2. **Set the section boundary.** Identify whether the target passage is Results, Discussion,
-   or another section, and apply [PR-AUTH Stage 3](pr-auth-academic-writing.md#stage-3--section-function-and-resultsdiscussion-boundary-audit)
+   or another section, and apply [PR-AUTH Stage 3](pr-auth-academic-writing.md)
    before style editing. For Results, preserve sufficient quantitative description, distinguish
    observations from patterns and bounded interpretations, and retain relevant literature citations
    when they explain an established function, assay, or directly comparable observation. Results
