@@ -20,23 +20,36 @@ diagnosis in the requested format. For broader research review, use the standard
    unresolved claim or citation question for the author. Apply [PR-CAL](pr-cal-evidence-calibration.md)
    when adjudicating a scientific claim is part of the task.
 
-2. **Read for style.** Read the relevant sections of the supplied samples before rewriting. Prefer
-   passages that match the target's article type and section. Use author-written samples to
-   calibrate personal voice and author-selected publications to calibrate the requested style.
-   Identify useful habits such as sentence rhythm, paragraph openings, transitions, and placement of
-   qualifiers. Apply them in fresh wording that fits the section and any applicable venue
-   requirements. Draw scientific details solely from the target text and its supporting material. When a
-   representative sample is unavailable, use restrained academic English and report that the style
-   pass used the target section as its guide.
+2. **Set the section boundary.** Identify whether the target passage is Results, Discussion,
+   or another section, and apply [PR-AUTH Stage 3](pr-auth-academic-writing.md#stage-3--section-function-and-resultsdiscussion-boundary-audit)
+   before style editing. For Results, preserve sufficient quantitative description, distinguish
+   observations from patterns and bounded interpretations, and retain relevant literature citations
+   when they explain an established function, assay, or directly comparable observation. Results
+   need not be citation-free or interpretation-free. Do not expand a local interpretation into an
+   untested mechanism, broad literature synthesis, or ecological implication. For Discussion,
+   preserve the section's role in integrating findings, evaluating mechanisms and alternatives,
+   comparing literature, and explaining implications, while keeping every claim evidence-matched.
+   Flag proposed movement between Results and Discussion separately; do not silently relocate
+   substantive content during a style pass.
 
-3. **Make targeted edits.** Replace stock openings, redundant transitions, clause-heavy sentences,
+3. **Read for style.** Read the relevant sections of the supplied samples before rewriting. Prefer
+   passages that match the target's article type and the same manuscript section. Use Results
+   samples to calibrate Results prose and Discussion samples to calibrate Discussion prose.
+   Use author-written samples to calibrate personal voice and author-selected publications to
+   calibrate the requested venue or section style. Identify useful habits such as sentence rhythm,
+   paragraph openings, transitions, and placement of qualifiers. Apply them in fresh wording that
+   fits the section and any applicable venue requirements. Draw scientific details solely from the
+   target text and its supporting material. When a representative sample is unavailable, use
+   restrained academic English and report that the style pass used the target section as its guide.
+
+4. **Make targeted edits.** Replace stock openings, redundant transitions, clause-heavy sentences,
    and vague wording when the revision makes the point clearer. Keep disciplinary terminology and
    evidence-matched qualifiers. Retain every citation, equation, number, unit, and figure or table
    reference, with each citation still supporting the same proposition. Put proposed changes to
    data, interpretation, or citation support in the review notes for author verification. Continue
    with wording edits whose meaning is clear.
 
-4. **Compare with the original.** Apply PR-AUTH's meaning-diff check to the revised passage. Check
+5. **Compare with the original.** Apply PR-AUTH's meaning-diff check to the revised passage. Check
    that the same result, comparison, attribution, causal direction, and uncertainty are conveyed
    after splitting or reordering sentences. Check citation placement as well as citation presence.
    Restore the original wording where an edit changes the evidence boundary. Follow the
@@ -49,11 +62,16 @@ Return the revised passage in the requested language and a short note on substan
 changes and their reasons. Include author verification items when any remain. Apply the requested
 markup or tracked-edit convention if one was specified.
 
-A direct invocation in a workspace with this playbook available is:
+Direct invocations in a workspace with this playbook available include:
 
-> Run academic-humanizer on my Discussion. Use the relevant sections of the attached PDFs as
-> style references and the supplied figure as evidence. Show the revision and briefly explain
-> the consequential wording changes.
+> Run academic-humanizer on my Results section. Use the Results sections of the attached
+> Nature Communications papers as style references and the supplied figures and tables as
+> evidence. Check the Results–Discussion boundary, retain appropriate Results citations, and
+> preserve the quantitative findings. Show the revision and explain consequential changes.
+
+> Run academic-humanizer on my Discussion. Use the relevant Discussion sections of the attached
+> PDFs as style references and the supplied figures as evidence. Show the revision and briefly
+> explain the consequential wording changes.
 
 ## Validation examples
 
@@ -66,6 +84,16 @@ A direct invocation in a workspace with this playbook available is:
   and two review samples, use the research article's relevant sections to see how the authors
   connect results, controls, and interpretation. Draw on review sections to frame context or
   synthesize evidence where relevant.
+- **Results boundary and citation.** A Results paragraph reports a measured metabolite
+  difference and cites prior work for the established physiological role of that metabolite.
+  Retain the concise citation and the quantitative observation, but do not infer an unmeasured
+  interspecies flux. Flag any broader mechanistic explanation for Discussion.
+- **Results interpretation.** Keep a concise statement that directly summarizes a measured
+  community-level isotope response. Do not remove all interpretation from Results, but do not
+  assign the bulk signal to a particular species without species-resolved evidence.
+- **Section-matched style.** When revising Results, use Results passages as the primary style
+  references; when revising Discussion, use Discussion passages. Do not transfer the rhetorical
+  register of one section mechanically to the other.
 - **Evidence question.** A bulk isotope measurement is cited for species-specific fixation. Flag
   the attribution for review and continue with safe wording changes elsewhere in the passage.
 - **Routing control.** A request to recalculate isotope enrichment from a spreadsheet follows
