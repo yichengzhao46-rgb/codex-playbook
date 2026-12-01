@@ -17,20 +17,33 @@ diagnosis in the requested format. For broader research review, use the standard
 1. **Check the evidence.** Apply PR-AUTH's meaning lock and scientific evidence audit before
    editing. Identify the strength and scope of each claim, including its measured quantity,
    comparison, conditions, organism or population, uncertainty, and evidence pointer. Record any
-   unresolved claim or citation question for the author. Apply [PR-CAL](pr-cal-evidence-calibration.md)
-   when adjudicating a scientific claim is part of the task.
+   unresolved claim or citation question for the author. Use [PR-CAL](pr-cal-evidence-calibration.md)
+   to keep claims within the evidence corridor—preventing both overclaiming and unnecessary
+   underclaiming—whenever claim strength is evaluated or adjusted. The strongest defensible wording,
+   rather than the most cautious wording, is the target. PR-CAL calibration does not license stronger
+   wording from precedent alone: the manuscript's own evidence determines the exact verb, attribution,
+   and specificity.
 
 2. **Set the section boundary.** Identify whether the target passage is Results, Discussion,
    or another section, and apply [PR-AUTH Stage 3](pr-auth-academic-writing.md)
    before style editing. For Results, preserve sufficient quantitative description, distinguish
    observations from patterns and bounded interpretations, and retain relevant literature citations
    when they explain an established function, assay, or directly comparable observation. Results
-   need not be citation-free or interpretation-free. Do not expand a local interpretation into an
-   untested mechanism, broad literature synthesis, or ecological implication. For Discussion,
-   preserve the section's role in integrating findings, evaluating mechanisms and alternatives,
-   comparing literature, and explaining implications, while keeping every claim evidence-matched.
-   Flag proposed movement between Results and Discussion separately; do not silently relocate
-   substantive content during a style pass.
+   need not be citation-free or interpretation-free. Keep three evidence levels distinct:
+   (i) directly measured or experimentally tested effects, which should be stated directly at the
+   level measured; (ii) interpretations supported by convergent evidence, which should retain the
+   strongest conclusion warranted by that evidence; and (iii) untested mechanistic explanations,
+   which must remain appropriately qualified or be flagged for Discussion. If a mechanism was
+   directly tested, report the mechanistic conclusion at the level that the experiment establishes.
+   Do not weaken a measured effect merely because a more detailed mechanism remains unresolved.
+   Equally, do not expand a local interpretation into an untested mechanism, broad literature
+   synthesis, or ecological implication. For Discussion, preserve the section's role in integrating
+   findings, evaluating mechanisms and alternatives, comparing literature, and explaining
+   implications. Retain the strongest defensible synthesis while distinguishing established
+   observations from inferential mechanisms and unresolved alternatives. Apply PR-CAL in both
+   directions: do not overstate the evidence, and do not dilute a well-supported conclusion into
+   unnecessary agnosticism. Flag proposed movement between Results and Discussion separately; do
+   not silently relocate substantive content during a style pass.
 
 3. **Read for style.** Read the relevant sections of the supplied samples before rewriting. Prefer
    passages that match the target's article type and the same manuscript section. Use Results
@@ -44,15 +57,22 @@ diagnosis in the requested format. For broader research review, use the standard
 
 4. **Make targeted edits.** Replace stock openings, redundant transitions, clause-heavy sentences,
    and vague wording when the revision makes the point clearer. Keep disciplinary terminology and
-   evidence-matched qualifiers. Retain every citation, equation, number, unit, and figure or table
-   reference, with each citation still supporting the same proposition. Put proposed changes to
-   data, interpretation, or citation support in the review notes for author verification. Continue
-   with wording edits whose meaning is clear.
+   evidence-matched qualifiers. Do not add mechanical hedging (such as gratuitous `may`, `might`,
+   `appeared to`, or `seems to`) to direct measurements, established patterns, or directly tested
+   effects. Retain qualifiers when they express genuine uncertainty, indirect attribution, conditionality,
+   or an unresolved mechanism. Do not change a claim's evidential tier as a style choice; when claim
+   strength genuinely needs adjustment, apply PR-CAL and record the substantive change for author
+   verification. Retain every citation, equation, number, unit, and figure or table reference, with
+   each citation still supporting the same proposition. Put proposed changes to data, interpretation,
+   or citation support in the review notes for author verification. Continue with wording edits whose
+   meaning is clear.
 
 5. **Compare with the original.** Apply PR-AUTH's meaning-diff check to the revised passage. Check
    that the same result, comparison, attribution, causal direction, and uncertainty are conveyed
    after splitting or reordering sentences. Check citation placement as well as citation presence.
-   Restore the original wording where an edit changes the evidence boundary. Follow the
+   Check both directions: the revision must neither overstate the evidence nor dilute well-supported
+   claims into overly tentative prose. Restore the original wording where an edit changes the evidence
+   boundary without an approved scientific reason. Follow the
    [academic AI-writing integrity rule](../rules/academic-ai-writing-integrity.md) for recoverable
    file edits, author verification, and disclosure.
 
@@ -91,6 +111,28 @@ Direct invocations in a workspace with this playbook available include:
 - **Results interpretation.** Keep a concise statement that directly summarizes a measured
   community-level isotope response. Do not remove all interpretation from Results, but do not
   assign the bulk signal to a particular species without species-resolved evidence.
+- **Directly tested response without mechanical hedging.** A high-O₂ perturbation produces a
+  statistically supported decrease in a measured coculture response. State the measured contrast
+  directly rather than writing that the response `appeared to` decrease or `might indicate` a
+  decrease. Keep the interpretation at the measured coculture level; do not infer a specific
+  interspecies carrier, flux, or species-specific response unless that was independently tested.
+- **Section-matched style.** When revising Results, use Results passages as the primary style
+  references; when revising Discussion, use Discussion passages. Do not transfer the rhetorical
+  register of one section mechanically to the other.
+- **Evidence question.** A bulk isotope measurement is cited for species-specific fixation. Flag
+  the attribution for review and continue with safe wording changes elsewhere in the passage.
+- **Routing control.** A request to recalculate isotope enrichment from a spreadsheet follows
+  PR-DATA. A general scientific manuscript review follows PR-RSCH with the relevant PR-AUTH checks.
+
+## Style and evidence rules
+
+- **Balanced evidence calibration.** Preserve the strongest, clearest conclusion supported at the
+  measured level. Avoid both unsupported certainty and unnecessary underclaiming.
+- **No mechanical hedging.** When a Results passage reports a directly measured treatment response
+  or experimentally tested perturbation with appropriate statistical support, state the observed
+  response directly. Do not weaken it with gratuitous qualifiers such as `appeared to` or
+  `might indicate`. Preserve genuine statistical uncertainty and keep unmeasured mechanisms,
+  species attributions, and fluxes properly bounded.
 - **Section-matched style.** When revising Results, use Results passages as the primary style
   references; when revising Discussion, use Discussion passages. Do not transfer the rhetorical
   register of one section mechanically to the other.
