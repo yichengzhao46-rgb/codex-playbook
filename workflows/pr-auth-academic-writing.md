@@ -35,6 +35,14 @@ or project-specific rule conflicts with a generic style preference, follow the
 more specific authoritative instruction unless it would violate scientific
 accuracy or research integrity.
 
+## Author-voice final pass
+
+Use [academic-humanizer](academic-humanizer.md) for explicit invocations and near-final
+author-voice calibration. Run the meaning lock and evidence audit before rewriting and use
+the meaning-diff validation below to check the result.
+
+For reusable, section-matched style references, consult the [academic-writing sample library](../examples/academic-writing/README.md). Sample profiles document rhetorical structure and writing conventions; they do not supply evidence for the manuscript under review. Apply the target manuscript's data, evidence boundaries, journal instructions, and PolyU requirements first. See [CORE-01](../examples/academic-writing/zhou-et-al-aerobic-methanotroph-dnra-reference.md) for a Bath-focused methanotroph research article and its explicit Results–Discussion boundary cautions.
+
 ## Stage 1 — Meaning lock
 
 Before rewriting, identify and lock the following where present:
@@ -119,7 +127,113 @@ not assign mixed-community ATP/NAD(H) to RP, do not convert metabolite depletion
 into a confirmed Bath-to-RP flux, and do not call a conductive-material response
 DIET without the required evidence.
 
-## Stage 3 — PolyU academic-style audit
+## Stage 3 — Section function and Results–Discussion boundary audit
+
+Identify the target section and its rhetorical function before editing. Apply the target
+journal's instructions where available. Do not assume that Results must be citation-free
+or interpretation-free, and do not treat every interpretive sentence as Discussion.
+
+### Results: describe the data and interpret within the evidence
+
+The Results section should:
+
+- report the observations that matter to the paper's central argument, with sufficient
+  quantitative detail: measured values or ranges, direction and magnitude of change,
+  relevant comparisons, conditions, time points, variability, and statistical support;
+- identify the principal patterns across treatments, time points, populations, or
+  measurements rather than narrating every plotted value or listing every gene;
+- state concise conclusions that follow directly from the presented data;
+- include a brief local interpretation when it helps explain what the observed pattern
+  means at the level actually measured.
+
+Do not reduce Results to a raw data inventory. A Results paragraph may move from a
+specific observation to a pattern and then to a bounded interpretation. The interpretation
+must not exceed the measurement's resolution or the experiment's causal power.
+
+### Literature citations in Results
+
+Citations are permitted in Results when they serve the immediate interpretation of the
+current experiment. Appropriate uses include:
+
+- establishing a known biochemical or physiological function relevant to a measured
+  marker, metabolite, pathway, inhibitor, or gene;
+- briefly explaining the biological basis of an assay or experimental comparison;
+- giving concise precedent for a directly comparable observation;
+- providing the minimum context needed to understand why a particular result matters.
+
+A citation in Results must support the specific statement to which it is attached.
+Keep the citation attached to the same proposition during editing. Do not remove a
+citation merely because it appears in Results, and do not use a citation as a substitute
+for reporting the current study's data.
+
+Keep literature context selective. A long survey of previous studies, extended
+comparison of competing mechanisms, or broad ecological synthesis normally belongs
+in Discussion.
+
+### What belongs primarily in Discussion
+
+Develop the following mainly in Discussion:
+
+- why the observed pattern may have occurred when the cause was not directly tested;
+- mechanistic explanations that integrate several findings but remain inferential;
+- extended comparison with previous studies, including agreement, disagreement, and
+  differences in experimental systems;
+- alternative explanations and unresolved causal routes;
+- broader ecological, theoretical, or biotechnological implications;
+- a systematic assessment of limitations and future experiments.
+
+A short qualification may remain in Results when it is necessary to prevent a
+misinterpretation of the data. Do not move every caveat mechanically to Discussion.
+
+### Do not impose a blanket ban on mechanisms in Results
+
+When an experiment directly tests a mechanism, its result may and should be reported
+in Results. Examples include a validated knockout/complementation test, a specific
+inhibitor response with appropriate controls, a substrate-rescue experiment, or a
+directly measured electron-transfer response. Report what the experiment establishes;
+reserve broader mechanistic integration and implications for Discussion.
+
+### Placement test
+
+For each interpretive sentence, ask:
+
+1. Does it state what the current observation shows at the level measured?
+   If yes, it can remain in Results.
+2. Does it explain an untested cause, combine several observations into a broader
+   mechanism, or generalize beyond the tested system?
+   If yes, move the explanation to Discussion or recast it as a clearly bounded
+   interpretation.
+3. Does it use literature only to explain a relevant established function or a
+   directly comparable observation?
+   If yes, a concise citation may remain in Results.
+4. Does it develop a broad literature comparison or ecological implication?
+   If yes, reserve it for Discussion.
+
+Do not relocate substantive text silently during a style pass. Flag proposed
+Results-to-Discussion moves separately for author review.
+
+### Bath–RP / MOB-EET application
+
+Apply the following measurement-specific boundaries when reviewing this project:
+
+- Bulk ¹³C-HCO₃⁻ incorporation supports a community-level inorganic carbon
+  incorporation conclusion; do not assign it to RP without species-resolved evidence.
+- Lower residual H₂, formate, or acetate concentrations describe altered net
+  extracellular metabolite pools; they do not alone establish production rates,
+  partner uptake, or Bath-to-RP flux.
+- Bulk ATP and NADH/NAD⁺ measurements describe the measured coculture-level state;
+  do not assign them specifically to Bath or RP.
+- Transcript abundance supports a transcriptional response or candidate pathway
+  involvement, not pathway flux or functional activity by itself.
+- A high-O₂ response may be described as an oxygen-dependent change in coculture
+  performance; do not state that O₂ directly inhibited MIET unless that route was
+  specifically tested.
+
+These boundaries must not make the review excessively conservative. Use the
+strongest and clearest conclusion that the actual evidence supports, while keeping
+species attribution, causality, and mechanism at the correct level.
+
+## Stage 4 — PolyU academic-style audit
 
 Apply the PolyU ELC principles of formal, precise, clear, objective, and
 well-organised academic writing.
@@ -163,7 +277,7 @@ Prefer evidence-matched devices where appropriate, including:
 Do not add hedging mechanically. Direct measurements and established procedural
 facts should remain direct when uncertainty is not present.
 
-## Stage 4 — Authorship and information-density audit
+## Stage 5 — Authorship and information-density audit
 
 The goal is not to make academic writing informal. The goal is to make the prose
 traceable to the researcher's actual evidence and reasoning.
@@ -189,7 +303,7 @@ Increase research specificity by naming the relevant condition, comparison,
 measurement, temporal pattern, or converging evidence when that information is
 already supported by the source text.
 
-## Stage 5 — AI-writing risk classification
+## Stage 6 — AI-writing risk classification
 
 Do not report an invented probability of AI authorship. Use a qualitative
 formulaic-writing risk classification instead:
@@ -206,7 +320,7 @@ AI-detector outputs, including institutional detector reports, are external
 signals only. They must not be treated as proof of authorship and must not
 supersede scientific or academic-writing requirements.
 
-## Stage 6 — Evidence-preserving rewrite
+## Stage 7 — Evidence-preserving rewrite
 
 For each revised paragraph:
 
@@ -221,7 +335,7 @@ Avoid thesaurus-style synonym replacement, random sentence inversion,
 intentional grammatical errors, artificial burstiness, or any other tactic whose
 sole purpose is to bypass an AI detector.
 
-## Stage 7 — Meaning-diff validation
+## Stage 8 — Meaning-diff validation
 
 Compare original and revised versions and explicitly check:
 

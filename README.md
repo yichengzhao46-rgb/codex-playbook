@@ -29,6 +29,13 @@ For operational use:
 - [`skills/literature-guided-analysis/SKILL.md`](skills/literature-guided-analysis/SKILL.md) — **stable / forward-validated once** recommendation-first workflow that uses published literature to interpret user data patterns, generate 3–5 candidate analysis directions, distinguish current-data analysis from new evidence generation, and produce a detailed plan after user selection.
 - [`workflows/bath-rp-species-resolved-transcriptomics.md`](workflows/bath-rp-species-resolved-transcriptomics.md) — **experimental / specification-complete** Bath–RP dual-species bulk RNA-seq workflow covering combined-reference species assignment, RP DESeq2/GSEA, Bath within-species transcriptional support, homolog/ambiguity auditing, and Fig. 3.5 / Figs. S18–S24 outputs. Invoke with `run WF-RNA-DUAL` or `run the Bath–RP transcriptomics workflow`.
 
+## Academic writing reference library
+
+- [Academic-writing sample index](examples/academic-writing/README.md) — curated, section-matched writing references for PR-AUTH / Academic Humanizer.
+- [CORE-01: Zhou et al., aerobic methanotroph DNRA](examples/academic-writing/zhou-et-al-aerobic-methanotroph-dnra-reference.md) — Bath-focused research article analyzed for abstract, Introduction, Results, Discussion-equivalent Environmental implications, Methods, figure captions, and evidence boundaries.
+
+The library stores writing analyses and source metadata rather than complete manuscripts. Samples guide structure and style only; they do not replace the target manuscript's evidence or journal requirements.
+
 ## Repository structure
 
 ```text
