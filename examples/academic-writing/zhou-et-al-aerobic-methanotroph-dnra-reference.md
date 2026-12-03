@@ -256,13 +256,13 @@ The next paragraph discusses oxygen-minimum zones, estuarine sediments, stratifi
 
 **Evidence boundary:** these ecological partnerships are proposed implications, not direct demonstrations of interactions in the tested batch cultures. Use language such as *may*, *could*, *potential*, or *suggest* where the ecological process was not measured.
 
-### Paragraph 3 — Broader significance
+### Closing sentences — Broader significance
 
-The closing passage links global deoxygenation with the possible relevance of this pathway to future biogeochemical models.
+The section closes by linking global deoxygenation with the possible relevance of this pathway to future biogeochemical models. These sentences extend the ecological argument developed in the preceding paragraph rather than forming a separate third paragraph.
 
 **Function:** end with a broader implication that follows from the study's environmental context.
 
-**Writing lesson:** the final paragraph should expand the scale of relevance without introducing a new experimental claim.
+**Writing lesson:** the closing sentences should expand the scale of relevance without introducing a new experimental claim.
 
 ### Discussion checklist
 
