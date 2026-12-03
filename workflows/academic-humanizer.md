@@ -45,7 +45,7 @@ diagnosis in the requested format. For broader research review, use the standard
    unnecessary agnosticism. Flag proposed movement between Results and Discussion separately; do
    not silently relocate substantive content during a style pass.
 
-3. **Read for style.** Read the relevant sections of the supplied samples before rewriting. Prefer
+3. **Read for style.** Read the relevant sections of the supplied samples before rewriting. When the repository's [academic-writing sample library](../examples/academic-writing/README.md) is available, inspect its index and select a relevant profile such as [CORE-01](../examples/academic-writing/zhou-et-al-aerobic-methanotroph-dnra-reference.md). Treat sample profiles as section-specific rhetorical references, not as scientific evidence or phrase banks. Prefer passages that match the target's article type and the same manuscript section. Prefer
    passages that match the target's article type and the same manuscript section. Use Results
    samples to calibrate Results prose and Discussion samples to calibrate Discussion prose.
    Use author-written samples to calibrate personal voice and author-selected publications to
