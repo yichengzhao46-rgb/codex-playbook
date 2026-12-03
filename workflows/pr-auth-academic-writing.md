@@ -41,6 +41,8 @@ Use [academic-humanizer](academic-humanizer.md) for explicit invocations and nea
 author-voice calibration. Run the meaning lock and evidence audit before rewriting and use
 the meaning-diff validation below to check the result.
 
+For reusable, section-matched style references, consult the [academic-writing sample library](../examples/academic-writing/README.md). Sample profiles document rhetorical structure and writing conventions; they do not supply evidence for the manuscript under review. Apply the target manuscript's data, evidence boundaries, journal instructions, and PolyU requirements first. See [CORE-01](../examples/academic-writing/zhou-et-al-aerobic-methanotroph-dnra-reference.md) for a Bath-focused methanotroph research article and its explicit Results–Discussion boundary cautions.
+
 ## Stage 1 — Meaning lock
 
 Before rewriting, identify and lock the following where present:
